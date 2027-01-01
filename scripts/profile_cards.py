@@ -11,7 +11,7 @@ OWNER = "MVS-source"
 API = "https://api.github.com"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 PALETTE = ("#2DD4BF", "#58A6FF", "#D2A8FF", "#F2CC60", "#FF9B80", "#A5D6A7")
-CORE = ("Python", "TypeScript", "Go", "C++")
+CORE = ("Python", "TypeScript", "JavaScript", "C++")
 
 
 def request_json(path):
