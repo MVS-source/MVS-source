@@ -3,6 +3,7 @@ name: Profile cards
 on:
   pull_request:
     paths:
+      - "ReadMe.md"
       - "scripts/**"
       - "assets/**"
       - ".github/workflows/profile-cards.yml"

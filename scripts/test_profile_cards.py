@@ -1,5 +1,6 @@
 import unittest
 from collections import Counter
+from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 from xml.etree import ElementTree as ET
 from profile_cards import collect, stats_card, languages_card
@@ -37,6 +38,14 @@ class Cards(unittest.TestCase):
             return [] if path.startswith("/users/") else {"total_count": 0, "incomplete_results": True}
         with self.assertRaises(ValueError):
             collect(fetch)
+
+    def test_readme_uses_local_cards(self):
+        root = Path(__file__).resolve().parents[1]
+        readme = (root / "ReadMe.md").read_text(encoding="utf-8")
+        self.assertNotIn("github-readme-stats.vercel.app", readme)
+        for name in ("github-stats.svg", "languages.svg"):
+            self.assertIn(f'src="./assets/{name}"', readme)
+            self.assertTrue((root / "assets" / name).is_file())
 
     def test_svg_safe_and_well_formed(self):
         cards = [stats_card((79, 97, 37)), languages_card({}),

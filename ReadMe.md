@@ -49,7 +49,7 @@ I build AI-powered software and developer tools, combining LLM integration, agen
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MVS-source&amp;theme=dark&amp;background=0D1117&amp;ring=2DD4BF&amp;fire=2DD4BF&amp;currStreakLabel=58A6FF&amp;hide_border=true" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com/?user=MVS-source&amp;theme=dark&amp;background=0D1117&amp;ring=2DD4BF&amp;fire=2DD4BF&amp;currStreakLabel=58A6FF&amp;hide_border=true&amp;border_radius=14&amp;disable_animations=true" width="640" alt="GitHub streak">
 </p>
 
 <p align="center">
