@@ -45,7 +45,7 @@ I build AI-powered software and developer tools, combining LLM integration, agen
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MVS-source&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=2DD4BF&amp;hide_border=true&amp;show_icons=true&amp;include_all_commits=true" alt="GitHub stats">
+  <img src="./assets/github-stats.svg" width="640" alt="GitHub stats">
 </p>
 
 <p align="center">
@@ -53,5 +53,5 @@ I build AI-powered software and developer tools, combining LLM integration, agen
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MVS-source&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;hide_border=true&amp;layout=compact&amp;langs_count=8" alt="Most used languages">
+  <img src="./assets/languages.svg" width="640" alt="Language focus or public repository languages">
 </p>
