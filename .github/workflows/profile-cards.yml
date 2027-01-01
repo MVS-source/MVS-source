@@ -8,8 +8,6 @@ on:
       - "assets/**"
       - ".github/workflows/profile-cards.yml"
   workflow_dispatch:
-  schedule:
-    - cron: "41 5 * * 1"
 
 permissions:
   contents: read
@@ -26,23 +24,3 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s scripts -v
-
-  refresh:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: test
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - run: python3 scripts/profile_cards.py
-      - name: Update generated assets only
-        run: |
-          git add assets/github-stats.svg assets/languages.svg
-          if git diff --cached --quiet; then
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh public profile cards"
-          git push origin HEAD:main
